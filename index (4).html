@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c98 | احجز غسيل عربيتك</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#89CFF0;--line:#2b4552;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--blue);font-family:Cairo,Tahoma,sans-serif;line-height:1.7}
+main{max-width:560px;margin:auto;padding:32px 20px}
+h1{font-size:6rem;font-weight:900;margin:0;line-height:1;direction:ltr;text-align:right}
+h2{font-size:1.3rem;margin:32px 0 12px}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pack input{position:absolute;opacity:0}
+.pack span{display:block;height:100%;border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer}
+.pack b{display:block;font-size:1.8rem}
+.pack input:checked+span{background:var(--blue);color:#000;border-color:var(--blue)}
+.pack input:focus-visible+span{outline:3px solid #fff}
+label.f{display:block;margin-bottom:14px}
+.f input,.f textarea{width:100%;margin-top:4px;padding:12px;background:#000;color:var(--blue);border:1px solid var(--line);border-radius:10px;font:inherit}
+.f input:focus,.f textarea:focus{outline:2px solid var(--blue)}
+button{width:100%;padding:14px;background:var(--blue);color:#000;border:0;border-radius:10px;font:900 1.2rem Cairo,Tahoma,sans-serif;cursor:pointer}
+button:disabled{opacity:.6}
+#msg{font-weight:600;text-align:center;min-height:1.7em}
+.hide{display:none}
+.scene{width:100%;display:block;margin:8px 0}
+.car{animation:drive 1.6s cubic-bezier(.2,.8,.2,1) both}
+.wheel{transform-box:fill-box;transform-origin:center;animation:spin 1.6s cubic-bezier(.2,.8,.2,1) both}
+.drop{animation:rain .9s linear infinite}
+.foam{animation:foam 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.shine{animation:shine 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bub{position:fixed;bottom:-60px;border:1.5px solid var(--blue);border-radius:50%;opacity:.35;pointer-events:none;animation:up linear infinite}
+.pack span{transition:transform .2s,box-shadow .2s,background .2s}
+.pack span:hover,.pack input:checked+span{transform:translateY(-6px);box-shadow:0 8px 24px #89cff066}
+.pack svg{display:block;width:100%;height:60px}
+button{animation:glow 2s ease-in-out infinite}
+@keyframes drive{from{transform:translateX(420px)}}
+@keyframes spin{from{transform:rotate(720deg)}}
+@keyframes rain{from{transform:translateY(-20px)}to{transform:translateY(45px);opacity:0}}
+@keyframes foam{50%{transform:scale(1.35);opacity:.6}}
+@keyframes shine{0%,100%{transform:scale(0)}50%{transform:scale(1)}}
+@keyframes up{to{transform:translateY(-115vh) translateX(30px)}}
+@keyframes glow{50%{box-shadow:0 0 22px #89cff0aa}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bub,.drop{display:none}}
+.note{border:1px dashed var(--blue);border-radius:10px;padding:10px 14px}
+#slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+#slots input{position:absolute;opacity:0}
+#slots span{display:block;text-align:center;padding:8px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+#slots input:checked+span{background:var(--blue);color:#000}
+#slots input:focus-visible+span{outline:2px solid #fff}
+#slots input:disabled+span{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.limited{margin-top:32px;background:#ffd60a;color:#000;border-radius:14px;padding:12px;text-align:center;font-size:1.4rem;font-weight:900;animation:blink 4s ease-in-out infinite}
+.limited b{display:inline-block;background:#e10600;color:#fff;border-radius:8px;padding:0 12px;font-size:1.9rem}
+#offer h2{margin-top:16px}
+@keyframes blink{50%{box-shadow:0 0 14px #ffd60a88}}
+</style>
+</head>
+<body>
+<main>
+<h1>c98</h1>
+<svg class="scene" viewBox="0 0 420 200" role="img" aria-label="عربية بتتغسل">
+<path d="M30 22h360" stroke="#2b4552" stroke-width="8" stroke-linecap="round"/>
+<g stroke="#89CFF0" stroke-width="3" stroke-linecap="round"><path class="drop" style="animation-delay:-0.00s" d="M70 30v12"/><path class="drop" style="animation-delay:-0.23s" d="M105 30v12"/><path class="drop" style="animation-delay:-0.46s" d="M140 30v12"/><path class="drop" style="animation-delay:-0.69s" d="M175 30v12"/><path class="drop" style="animation-delay:-0.02s" d="M210 30v12"/><path class="drop" style="animation-delay:-0.25s" d="M245 30v12"/><path class="drop" style="animation-delay:-0.48s" d="M280 30v12"/><path class="drop" style="animation-delay:-0.71s" d="M315 30v12"/><path class="drop" style="animation-delay:-0.04s" d="M350 30v12"/></g>
+<g class="car"><path d="M40 160v-30q4-16 40-22l50-36q10-7 24-7h90q18 0 30 12l38 34q62 6 68 26v23z" fill="#89CFF0"/>
+<path d="M112 107l35-27q5-4 14-4h38v31zM211 76h35q10 0 18 7l26 24h-79z" fill="#000"/>
+<g fill="#fff"><circle class="foam" style="animation-delay:-0.0s" cx="150" cy="88" r="9"/><circle class="foam" style="animation-delay:-0.4s" cx="166" cy="80" r="13"/><circle class="foam" style="animation-delay:-0.8s" cx="184" cy="87" r="8"/><circle class="foam" style="animation-delay:-1.2s" cx="285" cy="110" r="10"/><circle class="foam" style="animation-delay:-1.6s" cx="299" cy="116" r="7"/><circle class="foam" style="animation-delay:-2.0s" cx="85" cy="122" r="8"/></g><g class="wheel"><circle cx="110" cy="160" r="24" fill="#000" stroke="#89CFF0" stroke-width="6"/><path d="M89 160h42M110 139v42" stroke="#89CFF0" stroke-width="3"/></g><g class="wheel"><circle cx="310" cy="160" r="24" fill="#000" stroke="#89CFF0" stroke-width="6"/><path d="M289 160h42M310 139v42" stroke="#89CFF0" stroke-width="3"/></g></g>
+<path class="shine" style="animation-delay:-0s" fill="#fff" d="M60 60l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path class="shine" style="animation-delay:-0.7s" fill="#fff" d="M365 75l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path class="shine" style="animation-delay:-1.3s" fill="#fff" d="M225 40l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+<path d="M20 186h380" stroke="#2b4552" stroke-width="3"/></svg>
+<p>غسيل عربيتك في المكان والميعاد اللي تختاره.</p>
+
+<form id="form">
+  <h2>اختار الباقة</h2>
+  <div class="packs">
+    <label class="pack"><input type="radio" name="الباقة" value="غسيل خارجي - 280 جنيه" required><span><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M8 44V32l20-5 18-15h30l18 15 18 5v12z"/><circle cx="32" cy="45" r="8"/><circle cx="90" cy="45" r="8"/></svg>غسيل خارجي<b>٢٨٠ جنيه</b></span></label>
+    <label class="pack"><input type="radio" name="الباقة" value="غسيل خارجي وداخلي - 380 جنيه"><span><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M42 8l8 28h24v14M50 36l-2 14"/><path d="M92 8v12M86 14h12"/></svg>غسيل خارجي وداخلي<b>٣٨٠ جنيه</b></span></label>
+  </div>
+
+  <div id="offer">
+  <div class="limited">🔥 لفترة محدودة! باقي <b id="days">30</b> يوم</div>
+  <h2>الاشتراك الشهري</h2>
+  <p class="note">عميلنا العزيز، يسعدنا انضمامك لاشتراك c98. يتم توقيع عقد الاشتراك وسداد نصف المبلغ في الزيارة الأولى، ويُسدد الباقي في الزيارة الثالثة. ويتم حجز نفس اليوم والساعة أسبوعياً لمدة ٥ أسابيع.</p>
+  <div class="packs">
+    <label class="pack"><input type="radio" name="الباقة" value="اشتراك خارجي - 800 جنيه"><span>٤ غسلات خارجي + الخامسة هدية<b>٨٠٠ جنيه</b></span></label>
+    <label class="pack"><input type="radio" name="الباقة" value="اشتراك خارجي وداخلي - 1300 جنيه"><span>٤ غسلات خارجي وداخلي + الخامسة هدية<b>١٣٠٠ جنيه</b></span></label>
+  </div>
+
+  </div>
+
+  <h2>بيانات الحجز</h2>
+  <label class="f">الاسم<input name="الاسم" required autocomplete="name"></label>
+  <label class="f">رقم الموبايل<input name="الموبايل" type="tel" required pattern="01[0125][0-9]{8}" title="رقم مصري من 11 رقم بالأرقام الإنجليزي" placeholder="01xxxxxxxxx"></label>
+  <label class="f">نوع العربية ولونها<input name="العربية" required></label>
+  <label class="f">اليوم<input name="اليوم" id="date" type="date" required></label>
+  <p>الساعة (المقفول محجوز)</p>
+  <div id="slots"></div>
+  <label class="f">المكان بالتفصيل<textarea name="المكان" rows="2" required></textarea></label>
+  <label class="f">ملاحظات (اختياري)<textarea name="ملاحظات" rows="2"></textarea></label>
+  <input type="text" name="botcheck" class="hide" tabindex="-1" autocomplete="off">
+  <button id="btn">احجز الغسلة</button>
+</form>
+<p id="msg" role="status"></p>
+</main>
+
+<script>
+for (let i = 0; i < 14; i++) {
+  const b = document.createElement("i"), size = 8 + Math.random() * 30;
+  b.className = "bub";
+  b.style.cssText = `left:${Math.random() * 95}%;width:${size}px;height:${size}px;animation-duration:${7 + Math.random() * 9}s;animation-delay:-${Math.random() * 12}s`;
+  document.body.append(b);
+}
+// حط لينك الـ Web app هنا
+const API = "https://script.google.com/macros/s/AKfycbzanNkkxuM3V5JOBqBi8ZTx2yGTSA52PxFZxeI2tnFglVMmHjg9QY8aRVoz5W_CFbZXIg/exec";
+
+const form = document.getElementById("form"), btn = document.getElementById("btn"), msg = document.getElementById("msg");
+const dateEl = document.getElementById("date"), slots = document.getElementById("slots");
+const cairo = () => new Date().toLocaleString("sv-SE", { timeZone: "Africa/Cairo" }).slice(0, 16);
+dateEl.min = cairo().slice(0, 10);
+let taken = null;
+
+// تاريخ بداية العرض ومدته بالأيام
+const OFFER_START = "2026-12-31", OFFER_DAYS = 30;
+const left = Math.min(OFFER_DAYS, OFFER_DAYS - (Date.parse(cairo().slice(0, 10)) - Date.parse(OFFER_START)) / 864e5);
+if (left > 0) document.getElementById("days").textContent = left;
+else document.getElementById("offer").remove();
+
+for (let m = 9 * 60; m <= 21 * 60; m += 30) {
+  const t = String(Math.floor(m / 60)).padStart(2, "0") + ":" + (m % 60 ? "30" : "00");
+  slots.insertAdjacentHTML("beforeend", `<label><input type="radio" name="الساعة" value="${t}" required disabled><span>${t}</span></label>`);
+}
+const mins = t => +t.slice(0, 2) * 60 + +t.slice(3);
+const addDays = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
+
+function paint() {
+  const d = dateEl.value, pack = form.elements["الباقة"].value;
+  const dates = d ? [0, 1, 2, 3, 4].slice(0, pack.startsWith("اشتراك") ? 5 : 1).map(i => addDays(d, i * 7)) : [];
+  slots.querySelectorAll("input").forEach(x => {
+    x.disabled = !d || (d + " " + x.value) <= cairo() ||
+      (taken || []).some(b => dates.includes(b.slice(0, 10)) && Math.abs(mins(b.slice(11)) - mins(x.value)) < 60);
+    if (x.disabled) x.checked = false;
+  });
+}
+async function load() {
+  try {
+    taken = (await (await fetch(API, { signal: AbortSignal.timeout(20000) })).json()).taken;
+  } catch {
+    taken = null;
+    msg.textContent = "تعذر تحميل المواعيد المحجوزة حالياً، وهيتم التأكد من ميعادك عند الحجز.";
+  }
+  paint();
+}
+form.addEventListener("change", paint);
+load();
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  btn.disabled = true;
+  msg.textContent = "بنبعت الحجز...";
+  try {
+    const res = await fetch(API, { method: "POST", body: JSON.stringify(Object.fromEntries(new FormData(form))), signal: AbortSignal.timeout(30000) });
+    const out = await res.json();
+    if (out.ok) { form.reset(); msg.textContent = "تم الحجز. رقم التيكيت: " + out.ticket; }
+    else msg.textContent = out.error;
+  } catch {
+    msg.textContent = "مش متأكدين إن الحجز وصل. كلمنا قبل ما تحجز تاني.";
+  }
+  btn.disabled = false;
+  load();
+});
+</script>
+</body>
+</html>
